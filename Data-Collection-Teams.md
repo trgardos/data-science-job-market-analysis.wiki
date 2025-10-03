@@ -1,6 +1,7 @@
 Teams:
 
 ## World Economic Forum
+
 1. Gregory Knapp
 
 
@@ -12,3 +13,4 @@ Teams:
 
 ## LinkedIn
 
+1. Nakyeong Kim
