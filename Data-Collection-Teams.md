@@ -13,4 +13,5 @@ Teams:
 
 ## LinkedIn
 
-1. Nakyeong Kim
+1. Mengxi (Elean) Zhong
+2. Nakyeong Kim
