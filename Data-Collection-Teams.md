@@ -4,6 +4,7 @@ Teams:
 
 1. Gregory Knapp
 2. Atul Aravind Das
+3. Zhe Yu (Jerry) Lin
 
 ## Bureau of Labor Statistics
 
