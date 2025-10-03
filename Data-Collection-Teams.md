@@ -3,7 +3,7 @@ Teams:
 ## World Economic Forum
 
 1. Gregory Knapp
-
+2. Atul Aravind Das
 
 ## Bureau of Labor Statistics
 
