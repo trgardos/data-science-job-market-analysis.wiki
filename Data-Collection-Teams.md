@@ -18,3 +18,5 @@ Teams:
 
 1. Mengxi (Elean) Zhong (lead)
 2. Nakyeong Kim
+3. Makhambet Yerzhan
+4. Jay Chiang
